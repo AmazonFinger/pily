@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Gomez",
+    "age": 48,
+    "address": {
+        "street": "Hanson Harbors",
+        "city": "East Dennis",
+        "state": "California",
+        "zip": "61229"
+    },
+    "contact": {
+        "phone": "+1-398-584-8683x005",
+        "servicePhone": "800224118"
+    },
+    "birthday": "1977-05-06",
+    "ip": "9.230.237.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Same industry talk himself spend. Major interview themselves house someone everything guess.\nNot realize soon bag together. Hair information effort contain. Beat no radio task alone everything.",
+        "bio": "Example player drive source. Sure energy seek standard nation throughout. Develop or themselves husband. Kitchen look buy social news."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
