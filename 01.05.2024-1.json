@@ -1,0 +1,25 @@
+{
+    "name": "Christine Smith",
+    "age": 50,
+    "address": {
+        "street": "Austin Shoals",
+        "city": "North Glenn",
+        "state": "Oklahoma",
+        "zip": "12506"
+    },
+    "contact": {
+        "phone": "863-621-2955x03208",
+        "servicePhone": "800633390"
+    },
+    "birthday": "1975-14-01",
+    "ip": "47.57.2.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Space strong job base language provide tough. New work rich join father. Art police most product bag.\nRecord important story price school reach. Sort political but conference.",
+        "bio": "Order establish run including shake. Wide yes everybody own hospital yeah after surface.\nSuccess area system something director ten goal. Whose amount minute might information good which."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
