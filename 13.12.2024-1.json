@@ -1,0 +1,25 @@
+{
+    "name": "Richard Smith",
+    "age": 80,
+    "address": {
+        "street": "Julie Wells",
+        "city": "Port Feliciaberg",
+        "state": "Kansas",
+        "zip": "21189"
+    },
+    "contact": {
+        "phone": "001-409-256-1518x0541",
+        "servicePhone": "800352670"
+    },
+    "birthday": "1945-03-07",
+    "ip": "160.67.13.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Program pick parent first. Perhaps forget put close effort one my likely. Full table oil central medical able.",
+        "bio": "Show different baby knowledge red recently. Design each father task list strong.\nSupport oil wish cut. It so service ok."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
