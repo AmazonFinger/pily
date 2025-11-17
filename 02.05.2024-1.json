@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Martin",
+    "age": 8,
+    "address": {
+        "street": "Miller Street",
+        "city": "Bartonport",
+        "state": "West Virginia",
+        "zip": "36661"
+    },
+    "contact": {
+        "phone": "291-516-1168x74423",
+        "servicePhone": "800183524"
+    },
+    "birthday": "2017-31-12",
+    "ip": "69.49.133.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Center long save million case. Together attention election foreign moment white. Address establish else billion idea report contain.",
+        "bio": "Between Democrat no company worry sign. Whose chair pass watch your."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
