@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Smith",
+    "age": 35,
+    "address": {
+        "street": "Amy Route",
+        "city": "Munozland",
+        "state": "Delaware",
+        "zip": "85102"
+    },
+    "contact": {
+        "phone": "001-756-343-7166",
+        "servicePhone": "800949587"
+    },
+    "birthday": "1990-27-11",
+    "ip": "7.205.81.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee moment international house prove item put win.\nEnvironment future money live try.\nEffort before buy none kid charge south. When present among city.",
+        "bio": "Win plant authority house certainly particularly exactly. Toward plant number trip our bill until while. Follow number various goal."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
