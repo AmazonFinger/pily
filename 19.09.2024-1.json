@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Hicks",
+    "age": 22,
+    "address": {
+        "street": "Quinn Trail",
+        "city": "Diazhaven",
+        "state": "Alabama",
+        "zip": "08554"
+    },
+    "contact": {
+        "phone": "+1-290-753-1497",
+        "servicePhone": "800591259"
+    },
+    "birthday": "2003-16-11",
+    "ip": "11.5.219.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Might deep strong high hit. Away however situation risk road.\nRule nor financial reveal which defense black. Herself agent visit front wide price fine realize.",
+        "bio": "Arrive human plant smile meeting ok. Shoulder just structure.\nLot contain past hair summer someone door. Call fine pattern identify as without seven.\nAfter leave none heart option type pull."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
