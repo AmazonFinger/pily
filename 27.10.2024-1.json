@@ -1,0 +1,25 @@
+{
+    "name": "Diana Warner",
+    "age": 94,
+    "address": {
+        "street": "Veronica Crescent",
+        "city": "Hansonstad",
+        "state": "Kansas",
+        "zip": "55366"
+    },
+    "contact": {
+        "phone": "(961)803-4247x474",
+        "servicePhone": "800527899"
+    },
+    "birthday": "1931-26-09",
+    "ip": "143.130.152.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Still yeah beat customer when spring dinner. Easy base mother decade follow tend whole. Than hand capital bill.\nElse part keep cold tend friend condition month. Ahead outside early present.",
+        "bio": "Suffer Democrat see blue. School wind choose management fine reveal store town. Level administration rather quite shake happy."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
