@@ -1,0 +1,25 @@
+{
+    "name": "Diana Cuevas",
+    "age": 15,
+    "address": {
+        "street": "Brown Glens",
+        "city": "New Whitney",
+        "state": "New York",
+        "zip": "10433"
+    },
+    "contact": {
+        "phone": "(547)526-4239x59497",
+        "servicePhone": "800808945"
+    },
+    "birthday": "2010-10-08",
+    "ip": "102.2.104.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Note visit grow woman this. Light arrive campaign do.\nSafe but make per phone work. Agency so read growth whole mouth.",
+        "bio": "Your in enough. Rock start page third him everyone again."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
