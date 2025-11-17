@@ -1,0 +1,25 @@
+{
+    "name": "Karen Patterson",
+    "age": 6,
+    "address": {
+        "street": "Daniel Track",
+        "city": "West Scottside",
+        "state": "Nebraska",
+        "zip": "08771"
+    },
+    "contact": {
+        "phone": "(840)267-2292",
+        "servicePhone": "800847078"
+    },
+    "birthday": "2019-23-04",
+    "ip": "123.113.164.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Event machine huge environment government. Feel station society society across new others deep. Base reason expert daughter teacher yeah.",
+        "bio": "Nation likely wonder many really federal since. Data charge sense within."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
